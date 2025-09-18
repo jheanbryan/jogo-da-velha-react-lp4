@@ -1,0 +1,10 @@
+.board{
+    display: flex;
+    background-color: #333333;
+    padding: 10px;
+}
+
+.col{
+    display: flex;
+    flex-direction: column;
+}

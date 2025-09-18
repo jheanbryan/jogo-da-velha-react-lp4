@@ -1,0 +1,36 @@
+
+.player-div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-name {
+  color: #FFFFFF;  
+  font-size: 1.2rem;  
+  margin-bottom: 5px;  
+  font-weight: 500; 
+}
+
+
+.player-name-input {
+  background-color: #333333;  
+  color: #FFFFFF; 
+  border: 2px solid #616161;  
+  padding: 10px;
+  font-size: 1rem; 
+  border-radius: 5px;  
+  width: 250px; 
+  transition: all 0.3s ease;  
+}
+
+
+.player-name-input:hover {
+  border-color: #fff; 
+}
+
+.player-name-input:focus {
+  border-color: #FF5722;  
+  outline: none; 
+  background-color: #4F4F4F;  
+}

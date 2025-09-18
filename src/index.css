@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #1E1E1E;
+    color: #fff;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    gap: 25px;
+}
+
+
+.x::before {
+    content: "X";
+    color: #FF5722; 
+    font-size: 6rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 100%;
+}
+
+
+.o::after {
+    content: "O";
+    color: #fff; 
+    font-size: 6rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 100%;
+}

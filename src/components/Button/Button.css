@@ -1,0 +1,13 @@
+.btnStart {
+    background-color: #FF5722; 
+    color: #FFFFFF; 
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.btnStart:hover {
+    color: #000;
+}
